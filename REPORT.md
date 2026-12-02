@@ -119,7 +119,9 @@ Thực hiện **so sánh công bằng với baseline zero-shot (`yolov8s-worldv2
 
 Toàn bộ trọng số (`models/final.pt`, 5,48 MB), ngưỡng chốt (`models/conf.txt`, `models/conf_review.txt`), bảng giá (`configs/ck_catalog.json`), ảnh mẫu kiểm thử nhanh (`samples/`) và log đánh giá (`docs/`) đều nằm sẵn trong repo.
 
-### 1. Tạo môi trường Python (khuyến nghị đường dẫn ngắn ngoài repo trên Windows) và cài thư viện
+### 1. Tạo môi trường Python và cài thư viện
+
+**Windows (PowerShell — khuyến nghị đường dẫn ngắn ngoài repo để tránh giới hạn độ dài đường dẫn PyTorch):**
 
 ```powershell
 $LabVenv = Join-Path $env:TEMP "ai20k-day18"
@@ -131,13 +133,27 @@ $LabPython = Join-Path $LabVenv "Scripts\python.exe"
 & $LabPython -m pip install -r requirements.txt
 ```
 
+**macOS / Linux (bash/zsh):**
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
 ### 2. Chạy ngay Web App POS Circle K (không cần tải lại dataset)
 
 ```powershell
+# Windows (PowerShell)
 & $LabPython -m streamlit run src/app.py
 ```
 
-Mở trình duyệt tại `http://localhost:8501`, chọn tab **Quét Ảnh Quầy** (có sẵn 10 ảnh mẫu trong `samples/`), **Chụp Webcam Quầy** hoặc **Video Quầy (Chống nhấp nháy)**.
+```bash
+# macOS / Linux
+streamlit run src/app.py
+```
+
+Mở trình duyệt tại `http://localhost:8501`, chọn tab **Quét Ảnh Quầy** (có sẵn 10 ảnh mẫu trong `samples/`), **Chụp Webcam Quầy** hoặc **Video Quầy (Chống nhấp nháy)**. Repo đã có sẵn `packages.txt` và `.streamlit/config.toml` để deploy trực tiếp lên **Streamlit Community Cloud** (`Main file path: src/app.py`).
 
 ### 3. Tái tạo toàn bộ dữ liệu, huấn luyện, chốt ngưỡng và đo kiểm từ đầu
 
