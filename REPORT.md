@@ -80,7 +80,8 @@ Kết quả test: mAP50 = 0.7369, mAP50-95 = 0.6088
 
 ## 5. App
 
-Demo: docs/demo.gif
+- Demo: https://chipno39-lab-day18.streamlit.app (Web App POS công khai trên Streamlit Community Cloud — mở và thử trực tiếp trên trình duyệt)
+- Demo: docs/demo.gif
 
 ![Demo Circle K Quick Checkout POS](docs/demo.gif)
 
