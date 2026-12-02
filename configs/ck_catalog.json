@@ -1,0 +1,47 @@
+{
+  "store_name": "Circle K Quick Checkout",
+  "currency": "VND",
+  "combo": {
+    "enabled": true,
+    "description": "Combo 1 Đồ ăn + 1 Đồ uống giảm 5.000đ",
+    "discount_vnd": 5000
+  },
+  "products": {
+    "hot_dog": {
+      "display_name": "Xúc xích nướng / Hot dog CK",
+      "price_vnd": 25000,
+      "category": "food",
+      "source_class": "hot dog"
+    },
+    "doughnut": {
+      "display_name": "Bánh Donut CK",
+      "price_vnd": 20000,
+      "category": "food",
+      "source_class": "doughnut"
+    },
+    "cookie": {
+      "display_name": "Bánh quy Cookie CK",
+      "price_vnd": 18000,
+      "category": "food",
+      "source_class": "cookie"
+    },
+    "cake": {
+      "display_name": "Bánh ngọt CK",
+      "price_vnd": 30000,
+      "category": "food",
+      "source_class": "cake"
+    },
+    "ice_cream": {
+      "display_name": "Kem tươi CK",
+      "price_vnd": 15000,
+      "category": "food",
+      "source_class": "ice cream"
+    },
+    "juice": {
+      "display_name": "Nước ép / Giải khát CK",
+      "price_vnd": 22000,
+      "category": "drink",
+      "source_class": "juice"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+=== BASELINE ZERO-SHOT (YOLO-WORLD) — SO SÁNH CÔNG BẰNG ===
+Model zero-shot: yolov8s-worldv2.pt
+Text prompts: ['hot dog', 'doughnut', 'cookie', 'cake', 'ice cream', 'juice']
+Ngưỡng conf chốt trên val: 0.20 (val Precision=0.3846, val Recall=0.4029, val F1=0.3936)
+
+Kết quả trên cùng tập test:
+  TP=107, FP=204, FN=185
+  Precision           = 0.3441
+  Recall              = 0.3664
+  F1                  = 0.3549
+  Exact Bill Accuracy = 0.2678
+  Bill Price MAE      = 30,104 VND/ảnh
+  Latency trung bình  = 22.2 ms/ảnh

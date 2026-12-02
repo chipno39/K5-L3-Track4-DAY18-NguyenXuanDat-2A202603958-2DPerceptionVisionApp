@@ -1,0 +1,34 @@
+=== KẾT QUẢ ĐO TRUNG THỰC TRÊN TẬP TEST (HELD-OUT) ===
+Model: models/final.pt
+Ngưỡng confidence (chốt từ val): 0.50
+Kích thước ảnh suy luận (imgsz): 512
+Số ảnh test: 183
+Tổng vật thật (GT): 292
+
+Kết quả test: mAP50 = 0.7369, mAP50-95 = 0.6088
+Kết quả app tại conf=0.50 (IoU>=0.50):
+  TP = 179, FP = 51, FN = 113
+  Precision = 0.7783
+  Recall    = 0.6130
+  F1        = 0.6858
+  Exact Bill Accuracy = 0.5519 (101/183 hóa đơn đúng 100%)
+  Count MAE           = 0.4481 món/ảnh
+  Bill Price MAE      = 9,978 VND/ảnh
+  Latency trung bình  = 23.4 ms/ảnh
+
+=== CHI TIẾT THEO TỪNG LỚP (conf đã chốt) ===
+Class                TP   FP   FN    Prec     Rec
+hot_dog              35    3   12   0.921   0.745
+doughnut             24   11   12   0.686   0.667
+cookie               18   16   46   0.529   0.281
+cake                 41    7   13   0.854   0.759
+ice_cream            25   12   23   0.676   0.521
+juice                36    2    7   0.947   0.837
+
+=== DANH SÁCH CA LỖI THẬT TRÊN TEST (90 ảnh có lỗi) ===
+- docs/errors/error_01.png | ảnh: pub_2461c958_feaae30ac8022b03.jpg | Hóa đơn GT=252.000đ vs Pred=20.000đ | Nhầm lớp: thật là 'cookie' nhưng đoán 'doughnut' (0.52); Bỏ sót (FN): thiếu 'cookie'; Bỏ sót (FN): thiếu 'cookie'; Bỏ sót (FN): thiếu 'cookie'; Bỏ sót (FN): thiếu 'cookie'; Bỏ sót (FN): thiếu 'cookie'; Bỏ sót (FN): thiếu 'cookie'; Bỏ sót (FN): thiếu 'cookie'; Bỏ sót (FN): thiếu 'cookie'; Bỏ sót (FN): thiếu 'cookie'; Bỏ sót (FN): thiếu 'cookie'; Bỏ sót (FN): thiếu 'cookie'; Bỏ sót (FN): thiếu 'cookie'; Bỏ sót (FN): thiếu 'cookie'
+- docs/errors/error_02.png | ảnh: pub_5fdb511e_001728517dee2b35.jpg | Hóa đơn GT=108.000đ vs Pred=0đ | Bỏ sót (FN): thiếu 'cookie'; Bỏ sót (FN): thiếu 'cookie'; Bỏ sót (FN): thiếu 'cookie'; Bỏ sót (FN): thiếu 'cookie'; Bỏ sót (FN): thiếu 'cookie'; Bỏ sót (FN): thiếu 'cookie'
+- docs/errors/error_03.png | ảnh: cktray_test_0035.jpg | Hóa đơn GT=87.000đ vs Pred=35.000đ | Nhầm lớp: thật là 'hot_dog' nhưng đoán 'cookie' (0.95); Bỏ sót (FN): thiếu 'ice_cream'; Bỏ sót (FN): thiếu 'cake'
+- docs/errors/error_04.png | ảnh: pub_05167726_b48af3db8fbdf7af.jpg | Hóa đơn GT=50.000đ vs Pred=0đ | Bỏ sót (FN): thiếu 'hot_dog'; Bỏ sót (FN): thiếu 'hot_dog'
+- docs/errors/error_05.png | ảnh: pub_8c0d16d2_7987e74bb1b88177.jpg | Hóa đơn GT=60.000đ vs Pred=20.000đ | Bỏ sót (FN): thiếu 'doughnut'; Bỏ sót (FN): thiếu 'doughnut'
+- docs/errors/error_06.png | ảnh: cktray_test_0008.jpg | Hóa đơn GT=60.000đ vs Pred=30.000đ | Nhầm lớp: thật là 'cake' nhưng đoán 'ice_cream' (0.96); Nhầm lớp: thật là 'cake' nhưng đoán 'ice_cream' (0.63)

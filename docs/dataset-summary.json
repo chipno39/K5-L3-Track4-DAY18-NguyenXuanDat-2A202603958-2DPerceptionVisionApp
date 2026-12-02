@@ -1,0 +1,64 @@
+{
+  "seed": 42,
+  "public_source": "Matthijs/snacks (CC BY 2.0, Google Open Images) + Matthijs/snacks-detection (CC BY 4.0)",
+  "split_method": "Group split strictly by photographer AuthorProfileURL (zero author overlap across train/val/test)",
+  "author_overlap_train_val": 0,
+  "author_overlap_train_test": 0,
+  "author_overlap_val_test": 0,
+  "duplicate_gt_boxes_removed": 261,
+  "unique_authors_per_split": {
+    "train": 493,
+    "val": 95,
+    "test": 96
+  },
+  "splits": {
+    "train": {
+      "total_images": 894,
+      "public_curated_images": 690,
+      "custom_ck_tray_images": 180,
+      "hard_negative_images": 24,
+      "self_captured_images": 0,
+      "total_boxes": 1370,
+      "boxes_per_class": {
+        "cake": 215,
+        "cookie": 229,
+        "doughnut": 270,
+        "hot_dog": 223,
+        "ice_cream": 218,
+        "juice": 215
+      }
+    },
+    "val": {
+      "total_images": 183,
+      "public_curated_images": 135,
+      "custom_ck_tray_images": 40,
+      "hard_negative_images": 8,
+      "self_captured_images": 0,
+      "total_boxes": 273,
+      "boxes_per_class": {
+        "cake": 47,
+        "cookie": 52,
+        "doughnut": 36,
+        "hot_dog": 45,
+        "ice_cream": 42,
+        "juice": 51
+      }
+    },
+    "test": {
+      "total_images": 183,
+      "public_curated_images": 135,
+      "custom_ck_tray_images": 40,
+      "hard_negative_images": 8,
+      "self_captured_images": 0,
+      "total_boxes": 292,
+      "boxes_per_class": {
+        "cake": 54,
+        "cookie": 64,
+        "doughnut": 36,
+        "hot_dog": 47,
+        "ice_cream": 48,
+        "juice": 43
+      }
+    }
+  }
+}

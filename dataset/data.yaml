@@ -1,0 +1,10 @@
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: hot_dog
+  1: doughnut
+  2: cookie
+  3: cake
+  4: ice_cream
+  5: juice
